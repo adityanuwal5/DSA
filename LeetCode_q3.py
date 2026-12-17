@@ -13,3 +13,9 @@ class Solution(object):
             char_set.add(s[right])
             max_length = max(max_length, right - left + 1)
         return max_length
+
+a = Solution()
+# Example usage:
+s = "abcabcbb"
+result = a.lengthOfLongestSubstring(s)
+print(f"The length of the longest substring without repeating characters in '{s}' is: {result}")
