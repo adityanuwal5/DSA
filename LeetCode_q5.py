@@ -1,6 +1,6 @@
 # Longest Palindromic Substring
 class Solution:
-    def longestPalindrome(self, s: str) -> str:
+    def longestPalindrome(self, s):
         if len(s) < 1:
             return ""
         
@@ -17,7 +17,7 @@ class Solution:
         
         return s[start:end + 1]
     
-    def expandAroundCenter(self, s: str, left: int, right: int) -> int:
+    def expandAroundCenter(self, s, left, right):
         while left >= 0 and right < len(s) and s[left] == s[right]:
             left -= 1
             right += 1
